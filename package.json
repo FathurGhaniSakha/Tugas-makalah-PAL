@@ -1,0 +1,15 @@
+{
+  "name": "service-automation-demo",
+  "version": "1.0.0",
+  "description": "Objek kajian teknis mengenai penyediaan dan automasi layanan.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Info: Unit testing belum diimplementasikan.\" && exit 0"
+  },
+  "author": "Fathur Ghani Sakha",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
